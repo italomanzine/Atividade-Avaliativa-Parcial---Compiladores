@@ -1,0 +1,36 @@
+# Ambiente virtual Python
+venv/
+env/
+ENV/
+
+# Arquivos compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Arquivos de cache do PLY
+parser.out
+parsetab.py
+
+# Arquivos de teste e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.log
+

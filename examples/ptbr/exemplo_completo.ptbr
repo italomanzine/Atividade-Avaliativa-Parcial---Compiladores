@@ -1,0 +1,88 @@
+// Exemplo de programa completo em Português Brasileiro
+// Demonstra todas as estruturas implementadas
+
+principal() {
+    // Declaração de variáveis de diferentes tipos
+    var inteiro idade, contador, limite;
+    var real altura, peso, imc;
+    var texto nome, status;
+    var logico aprovado, ativo;
+    
+    // Inicialização de variáveis
+    nome = "Ana Silva";
+    idade = 25;
+    altura = 1.65;
+    peso = 60.5;
+    ativo = verdadeiro;
+    aprovado = falso;
+    contador = 0;
+    limite = 10;
+    
+    // Cálculo do IMC
+    imc = peso / (altura * altura);
+    
+    // Estrutura condicional SE-SENAO simples
+    se (imc < 18.5) {
+        status = "Abaixo do peso";
+    } senao {
+        se (imc <= 24.9) {
+            status = "Peso normal";
+            aprovado = verdadeiro;
+        } senao {
+            se (imc <= 29.9) {
+                status = "Sobrepeso";
+            } senao {
+                status = "Obesidade";
+            }
+        }
+    }
+    
+    // Estrutura de repetição PARA
+    para (contador = 1; contador <= limite; contador++) {
+        se (contador % 2 == 0) {
+            // Número par
+            idade = idade + 1;
+        } senao {
+            // Número ímpar
+            idade = idade - 1;
+        }
+        
+        // Condição de parada antecipada
+        se (idade > 30) {
+            idade = 30;
+        }
+    }
+    
+    // Estrutura de repetição ENQUANTO
+    contador = 0;
+    enquanto (contador < 5 && ativo == verdadeiro) faca {
+        contador++;
+        
+        se (contador == 3) {
+            aprovado = verdadeiro;
+        }
+        
+        se (contador >= 4) {
+            ativo = falso;
+        }
+    }
+    
+    // Estrutura condicional complexa
+    se (aprovado == verdadeiro && ativo == falso) {
+        se (idade >= 18 && idade <= 65) {
+            status = "Aprovado final";
+        } senao {
+            status = "Fora da faixa etária";
+        }
+    } senao {
+        status = "Não aprovado";
+    }
+    
+    // Mais operações matemáticas
+    altura = altura + 0.01;
+    peso = peso - 1.5;
+    idade--;
+    contador++;
+    
+    retorna 0;
+}
